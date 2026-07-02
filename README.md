@@ -67,6 +67,16 @@ curl http://localhost:8080/api/products \
 - Seed script (auto-executed): `src/main/resources/data.sql`
 - Schema reference script (manual): `schema.sql`
 
+## Postman API Collection
+- Attached postman collection `LendingApplication.postman_collection.json` in resources folder for import into Postman.
+- Attachments include sample requests for login, product listing, loan creation, repayment, and notification retrieval.
+- API requests in the collection are pre-configured with environment variables for easy testing.
+- Postman collection includes post-response scripts to automatically set the `Authorization` header with the JWT token obtained from the login request.
+- Attached postman environment variable `LOAN_DEV.postman_environment.json` in resources folder for import into Postman environment variables.
+- Import the collection into Postman and set the `baseUrl` variable to `http://localhost:8080` for local testing.
+
 ## Notes
 - Database schema is auto-created by JPA (`spring.jpa.hibernate.ddl-auto=update`).
-
+- You can import postman collection using attached collection in resources folder or using the OpenAPI JSON url: `http://localhost:8080/v3/api-docs`
+- Swagger UI is available at `http://localhost:8080/swagger-ui.html` for interactive API testing.
+- Database console is available at `http://localhost:8080/h2-console` for inspecting the H2 database. Use JDBC URL `jdbc:h2:mem:testdb`, username `sa`, and no password to connect.

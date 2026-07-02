@@ -1,0 +1,2744 @@
+{
+  "info": {
+    "_postman_id": "6a3260cd-c5dd-4b41-aae5-444f4fd95b5d",
+    "name": "Lending Application API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "5995058",
+    "_collection_link": "https://go.postman.co/collection/5995058-6a3260cd-c5dd-4b41-aae5-444f4fd95b5d?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "api",
+      "item": [
+        {
+          "name": "customers",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "get Customer",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{bearerToken}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/customers/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "customers",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "description": "Added as a part of security scheme: bearer",
+                            "key": "Authorization",
+                            "value": "Bearer <token>"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/customers/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "customers",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1805"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": {\n    \"id\": 8380,\n    \"firstName\": \"string\",\n    \"lastName\": \"string\",\n    \"userName\": \"string\",\n    \"email\": \"string\",\n    \"identityNumber\": \"string\",\n    \"phoneNumber\": \"string\",\n    \"loanLimit\": 5548.956204899456\n  }\n}"
+                    },
+                    {
+                      "name": "get Customer OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/customers/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "customers",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "SAMEORIGIN"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Content-Length",
+                          "value": "223"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Thu, 02 Jul 2026 07:45:32 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"data\": {\n        \"email\": \"john@example.com\",\n        \"firstName\": \"John\",\n        \"id\": 1,\n        \"identityNumber\": \"ID-10001\",\n        \"lastName\": \"Doe\",\n        \"loanLimit\": 5000,\n        \"phoneNumber\": \"+12025550101\",\n        \"userName\": \"john\"\n    },\n    \"message\": \"Customer profile found\",\n    \"status\": true\n}"
+                    }
+                  ]
+                },
+                {
+                  "name": "delete Customer",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{bearerToken}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "DELETE",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/customers/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "customers",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "100"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "DELETE",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "description": "Added as a part of security scheme: bearer",
+                            "key": "Authorization",
+                            "value": "Bearer <token>"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/customers/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "customers",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1805"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": {\n    \"id\": 8380,\n    \"firstName\": \"string\",\n    \"lastName\": \"string\",\n    \"userName\": \"string\",\n    \"email\": \"string\",\n    \"identityNumber\": \"string\",\n    \"phoneNumber\": \"string\",\n    \"loanLimit\": 5548.956204899456\n  }\n}"
+                    },
+                    {
+                      "name": "delete Customer OK",
+                      "originalRequest": {
+                        "method": "DELETE",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/customers/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "customers",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "100"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "SAMEORIGIN"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Content-Length",
+                          "value": "267"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Thu, 02 Jul 2026 07:45:18 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"data\": {\n        \"email\": \"liBs8UHmLVFIW@OkVusITTKiAsgGlERiqjYCcYXP.shnt\",\n        \"firstName\": \"string\",\n        \"id\": 100,\n        \"identityNumber\": \"string\",\n        \"lastName\": \"string\",\n        \"loanLimit\": 1070.6437763503584,\n        \"phoneNumber\": \"string\",\n        \"userName\": \"string\"\n    },\n    \"message\": \"Customer profile deleted\",\n    \"status\": true\n}"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "list Customers",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{bearerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/customers",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "customers"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "description": "Added as a part of security scheme: bearer",
+                        "key": "Authorization",
+                        "value": "Bearer <token>"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/customers",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "customers"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": [\n    {\n      \"id\": 9038,\n      \"firstName\": \"string\",\n      \"lastName\": \"string\",\n      \"userName\": \"string\",\n      \"email\": \"string\",\n      \"identityNumber\": \"string\",\n      \"phoneNumber\": \"string\",\n      \"loanLimit\": 8943.06321859632\n    },\n    {\n      \"id\": 65,\n      \"firstName\": \"string\",\n      \"lastName\": \"string\",\n      \"userName\": \"string\",\n      \"email\": \"string\",\n      \"identityNumber\": \"string\",\n      \"phoneNumber\": \"string\",\n      \"loanLimit\": 6942.709664921805\n    }\n  ]\n}"
+                },
+                {
+                  "name": "list Customers OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/customers",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "customers"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "SAMEORIGIN"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "394"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Thu, 02 Jul 2026 07:36:26 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"data\": [\n        {\n            \"email\": \"john@example.com\",\n            \"firstName\": \"John\",\n            \"id\": 1,\n            \"identityNumber\": \"ID-10001\",\n            \"lastName\": \"Doe\",\n            \"loanLimit\": 5000,\n            \"phoneNumber\": \"+12025550101\",\n            \"userName\": \"john\"\n        },\n        {\n            \"email\": \"jane@example.com\",\n            \"firstName\": \"Jane\",\n            \"id\": 2,\n            \"identityNumber\": \"ID-10002\",\n            \"lastName\": \"Smith\",\n            \"loanLimit\": 9000,\n            \"phoneNumber\": \"+12025550102\",\n            \"userName\": \"jane\"\n        }\n    ],\n    \"message\": \"Customer profiles found\",\n    \"status\": true\n}"
+                }
+              ]
+            },
+            {
+              "name": "update Customer",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{bearerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "PUT",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"id\": 1,\n  \"phoneNumber\": \"string\",\n  \"email\": \"string\",\n  \"loanLimit\": 5353.907943250276\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/customers",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "customers"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "description": "Added as a part of security scheme: bearer",
+                        "key": "Authorization",
+                        "value": "Bearer <token>"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"id\": 2539,\n  \"phoneNumber\": \"string\",\n  \"email\": \"string\",\n  \"loanLimit\": 5353.907943250276\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/customers",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "customers"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": {\n    \"id\": 8380,\n    \"firstName\": \"string\",\n    \"lastName\": \"string\",\n    \"userName\": \"string\",\n    \"email\": \"string\",\n    \"identityNumber\": \"string\",\n    \"phoneNumber\": \"string\",\n    \"loanLimit\": 5548.956204899456\n  }\n}"
+                },
+                {
+                  "name": "update Customer OK",
+                  "originalRequest": {
+                    "method": "PUT",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"id\": 1,\n  \"phoneNumber\": \"string\",\n  \"email\": \"string\",\n  \"loanLimit\": 5353.907943250276\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/customers",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "customers"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "SAMEORIGIN"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "220"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Thu, 02 Jul 2026 07:50:20 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"data\": {\n        \"email\": \"string\",\n        \"firstName\": \"John\",\n        \"id\": 1,\n        \"identityNumber\": \"ID-10001\",\n        \"lastName\": \"Doe\",\n        \"loanLimit\": 5353.907943250276,\n        \"phoneNumber\": \"string\",\n        \"userName\": \"john\"\n    },\n    \"message\": \"Customer profile updated\",\n    \"status\": true\n}"
+                }
+              ]
+            },
+            {
+              "name": "create Customer",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{bearerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"email\": \"liBs8UHmLVFIW@OkVusITTKiAsgGlERiqjYCcYXP.shnt\",\n  \"firstName\": \"string\",\n  \"identityNumber\": \"string\",\n  \"lastName\": \"string\",\n  \"loanLimit\": 1070.6437763503584,\n  \"password\": \"string\",\n  \"phoneNumber\": \"string\",\n  \"userName\": \"string\"\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/customers",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "customers"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "description": "Added as a part of security scheme: bearer",
+                        "key": "Authorization",
+                        "value": "Bearer <token>"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"liBs8UHmLVFIW@OkVusITTKiAsgGlERiqjYCcYXP.shnt\",\n  \"firstName\": \"string\",\n  \"identityNumber\": \"string\",\n  \"lastName\": \"string\",\n  \"loanLimit\": 1070.6437763503584,\n  \"password\": \"string\",\n  \"phoneNumber\": \"string\",\n  \"userName\": \"string\"\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/customers",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "customers"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": {\n    \"id\": 8380,\n    \"firstName\": \"string\",\n    \"lastName\": \"string\",\n    \"userName\": \"string\",\n    \"email\": \"string\",\n    \"identityNumber\": \"string\",\n    \"phoneNumber\": \"string\",\n    \"loanLimit\": 5548.956204899456\n  }\n}"
+                },
+                {
+                  "name": "create Customer OK",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"email\": \"liBs8UHmLVFIW@OkVusITTKiAsgGlERiqjYCcYXP.shnt\",\n  \"firstName\": \"string\",\n  \"identityNumber\": \"string\",\n  \"lastName\": \"string\",\n  \"loanLimit\": 1070.6437763503584,\n  \"password\": \"string\",\n  \"phoneNumber\": \"string\",\n  \"userName\": \"string\"\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/customers",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "customers"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "SAMEORIGIN"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "267"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Thu, 02 Jul 2026 07:44:34 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"data\": {\n        \"email\": \"liBs8UHmLVFIW@OkVusITTKiAsgGlERiqjYCcYXP.shnt\",\n        \"firstName\": \"string\",\n        \"id\": 100,\n        \"identityNumber\": \"string\",\n        \"lastName\": \"string\",\n        \"loanLimit\": 1070.6437763503584,\n        \"phoneNumber\": \"string\",\n        \"userName\": \"string\"\n    },\n    \"message\": \"Customer profile created\",\n    \"status\": true\n}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "products",
+          "item": [
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "get Product",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{bearerToken}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/products/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "products",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "description": "Added as a part of security scheme: bearer",
+                            "key": "Authorization",
+                            "value": "Bearer <token>"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/products/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "products",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1805"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"status\": false,\n  \"message\": \"string\",\n  \"data\": {\n    \"id\": 8964,\n    \"name\": \"string\",\n    \"tenureValue\": 3732,\n    \"tenureType\": \"MONTHS\",\n    \"serviceFeeType\": \"PERCENTAGE\",\n    \"serviceFeeValue\": 982.1980458899948,\n    \"dailyFee\": 6667.751583461239,\n    \"lateFeeAmount\": 6545.202476408273,\n    \"lateFeeTriggerDays\": 9565\n  }\n}"
+                    },
+                    {
+                      "name": "get Product OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/products/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "products",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "SAMEORIGIN"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Content-Length",
+                          "value": "229"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Thu, 02 Jul 2026 07:40:49 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"data\": {\n        \"dailyFee\": 1,\n        \"id\": 1,\n        \"lateFeeAmount\": 15,\n        \"lateFeeTriggerDays\": 2,\n        \"name\": \"Quick Cash 30D\",\n        \"serviceFeeType\": \"PERCENTAGE\",\n        \"serviceFeeValue\": 2,\n        \"tenureType\": \"DAYS\",\n        \"tenureValue\": 30\n    },\n    \"message\": \"Product found\",\n    \"status\": true\n}"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "list Products",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{bearerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/products",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "products"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "description": "Added as a part of security scheme: bearer",
+                        "key": "Authorization",
+                        "value": "Bearer <token>"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/products",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "products"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": [\n    {\n      \"id\": 2592,\n      \"name\": \"string\",\n      \"tenureValue\": 1698,\n      \"tenureType\": \"DAYS\",\n      \"serviceFeeType\": \"FIXED\",\n      \"serviceFeeValue\": 6072.58372870494,\n      \"dailyFee\": 18.151140591990966,\n      \"lateFeeAmount\": 317.2986688814261,\n      \"lateFeeTriggerDays\": 1949\n    },\n    {\n      \"id\": 7611,\n      \"name\": \"string\",\n      \"tenureValue\": 384,\n      \"tenureType\": \"DAYS\",\n      \"serviceFeeType\": \"FIXED\",\n      \"serviceFeeValue\": 1457.8554634367802,\n      \"dailyFee\": 3766.150670044569,\n      \"lateFeeAmount\": 5436.639689020494,\n      \"lateFeeTriggerDays\": 1478\n    }\n  ]\n}"
+                },
+                {
+                  "name": "list Products OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/products",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "products"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "SAMEORIGIN"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "412"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Thu, 02 Jul 2026 07:40:10 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"data\": [\n        {\n            \"dailyFee\": 1,\n            \"id\": 1,\n            \"lateFeeAmount\": 15,\n            \"lateFeeTriggerDays\": 2,\n            \"name\": \"Quick Cash 30D\",\n            \"serviceFeeType\": \"PERCENTAGE\",\n            \"serviceFeeValue\": 2,\n            \"tenureType\": \"DAYS\",\n            \"tenureValue\": 30\n        },\n        {\n            \"dailyFee\": 2,\n            \"id\": 2,\n            \"lateFeeAmount\": 20,\n            \"lateFeeTriggerDays\": 3,\n            \"name\": \"Monthly Flex 3M\",\n            \"serviceFeeType\": \"FIXED\",\n            \"serviceFeeValue\": 100,\n            \"tenureType\": \"MONTHS\",\n            \"tenureValue\": 3\n        }\n    ],\n    \"message\": \"Products found\",\n    \"status\": true\n}"
+                }
+              ]
+            },
+            {
+              "name": "create Product",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{bearerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"dailyFee\": 2240.733203763167,\n  \"lateFeeAmount\": 3691.1390636735932,\n  \"lateFeeTriggerDays\": 1542,\n  \"name\": \"string\",\n  \"serviceFeeType\": \"FIXED\",\n  \"serviceFeeValue\": 7043.428774975065,\n  \"tenureType\": \"DAYS\",\n  \"tenureValue\": 9765\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/products",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "products"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "description": "Added as a part of security scheme: bearer",
+                        "key": "Authorization",
+                        "value": "Bearer <token>"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"dailyFee\": 2240.733203763167,\n  \"lateFeeAmount\": 3691.1390636735932,\n  \"lateFeeTriggerDays\": 1542,\n  \"name\": \"string\",\n  \"serviceFeeType\": \"FIXED\",\n  \"serviceFeeValue\": 7043.428774975065,\n  \"tenureType\": \"DAYS\",\n  \"tenureValue\": 9765\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/products",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "products"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": false,\n  \"message\": \"string\",\n  \"data\": {\n    \"id\": 8964,\n    \"name\": \"string\",\n    \"tenureValue\": 3732,\n    \"tenureType\": \"MONTHS\",\n    \"serviceFeeType\": \"PERCENTAGE\",\n    \"serviceFeeValue\": 982.1980458899948,\n    \"dailyFee\": 6667.751583461239,\n    \"lateFeeAmount\": 6545.202476408273,\n    \"lateFeeTriggerDays\": 9565\n  }\n}"
+                },
+                {
+                  "name": "create Product OK",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"dailyFee\": 2240.733203763167,\n  \"lateFeeAmount\": 3691.1390636735932,\n  \"lateFeeTriggerDays\": 1542,\n  \"name\": \"string\",\n  \"serviceFeeType\": \"FIXED\",\n  \"serviceFeeValue\": 7043.428774975065,\n  \"tenureType\": \"DAYS\",\n  \"tenureValue\": 9765\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/products",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "products"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "SAMEORIGIN"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "267"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Thu, 02 Jul 2026 07:41:21 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"data\": {\n        \"dailyFee\": 2240.733203763167,\n        \"id\": 100,\n        \"lateFeeAmount\": 3691.1390636735932,\n        \"lateFeeTriggerDays\": 1542,\n        \"name\": \"string\",\n        \"serviceFeeType\": \"FIXED\",\n        \"serviceFeeValue\": 7043.428774975065,\n        \"tenureType\": \"DAYS\",\n        \"tenureValue\": 9765\n    },\n    \"message\": \"Product created\",\n    \"status\": true\n}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "loans",
+          "item": [
+            {
+              "name": "repay",
+              "item": [
+                {
+                  "name": "repay Loan",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{bearerToken}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"amount\": 102,\n  \"loanId\": 101\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/loans/repay",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "loans",
+                        "repay"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "description": "Added as a part of security scheme: bearer",
+                            "key": "Authorization",
+                            "value": "Bearer <token>"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"amount\": 9948.000104916193,\n  \"loanId\": 9476\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/loans/repay",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "loans",
+                            "repay"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": {\n    \"id\": 2580,\n    \"customerId\": 3342,\n    \"productId\": 7373,\n    \"principalAmount\": 3586.751021808889,\n    \"outstandingAmount\": 2038.779250401923,\n    \"accruedLateFee\": 3569.993249937491,\n    \"structureType\": \"LUMP_SUM\",\n    \"billingCycleType\": \"INDIVIDUAL\",\n    \"dueDate\": \"1983-05-06\",\n    \"state\": \"CLOSED\"\n  }\n}"
+                    },
+                    {
+                      "name": "repay Loan OK",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"amount\": 102,\n  \"loanId\": 101\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/loans/repay",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "loans",
+                            "repay"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "SAMEORIGIN"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Content-Length",
+                          "value": "264"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Thu, 02 Jul 2026 08:02:44 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"data\": {\n        \"accruedLateFee\": 0,\n        \"billingCycleType\": \"CONSOLIDATED\",\n        \"customerId\": 1,\n        \"dueDate\": \"2026-08-31\",\n        \"id\": 101,\n        \"outstandingAmount\": 0,\n        \"principalAmount\": 100,\n        \"productId\": 1,\n        \"state\": \"CLOSED\",\n        \"structureType\": \"LUMP_SUM\"\n    },\n    \"message\": \"Repayment processed\",\n    \"status\": true\n}"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "{id}",
+              "item": [
+                {
+                  "name": "get Loan",
+                  "request": {
+                    "auth": {
+                      "type": "bearer",
+                      "bearer": [
+                        {
+                          "key": "token",
+                          "value": "{{bearerToken}}",
+                          "type": "string"
+                        }
+                      ]
+                    },
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/loans/:id",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "loans",
+                        ":id"
+                      ],
+                      "variable": [
+                        {
+                          "key": "id",
+                          "value": "1"
+                        }
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          },
+                          {
+                            "description": "Added as a part of security scheme: bearer",
+                            "key": "Authorization",
+                            "value": "Bearer <token>"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/loans/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "loans",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1805"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": {\n    \"id\": 2580,\n    \"customerId\": 3342,\n    \"productId\": 7373,\n    \"principalAmount\": 3586.751021808889,\n    \"outstandingAmount\": 2038.779250401923,\n    \"accruedLateFee\": 3569.993249937491,\n    \"structureType\": \"LUMP_SUM\",\n    \"billingCycleType\": \"INDIVIDUAL\",\n    \"dueDate\": \"1983-05-06\",\n    \"state\": \"CLOSED\"\n  }\n}"
+                    },
+                    {
+                      "name": "get Loan OK",
+                      "originalRequest": {
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/loans/:id",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "loans",
+                            ":id"
+                          ],
+                          "variable": [
+                            {
+                              "key": "id",
+                              "value": "1"
+                            }
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "SAMEORIGIN"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Content-Length",
+                          "value": "253"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Thu, 02 Jul 2026 07:35:15 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"data\": {\n        \"accruedLateFee\": 0,\n        \"billingCycleType\": \"INDIVIDUAL\",\n        \"customerId\": 1,\n        \"dueDate\": \"2026-07-22\",\n        \"id\": 1,\n        \"outstandingAmount\": 1020,\n        \"principalAmount\": 1000,\n        \"productId\": 1,\n        \"state\": \"OPEN\",\n        \"structureType\": \"LUMP_SUM\"\n    },\n    \"message\": \"Loan found\",\n    \"status\": true\n}"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "customer",
+              "item": [
+                {
+                  "name": "{customerId}",
+                  "item": [
+                    {
+                      "name": "list Customer Loans",
+                      "request": {
+                        "auth": {
+                          "type": "bearer",
+                          "bearer": [
+                            {
+                              "key": "token",
+                              "value": "{{bearerToken}}",
+                              "type": "string"
+                            }
+                          ]
+                        },
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/loans/customer/:customerId",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "loans",
+                            "customer",
+                            ":customerId"
+                          ],
+                          "variable": [
+                            {
+                              "key": "customerId",
+                              "value": "1"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "OK",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              },
+                              {
+                                "description": "Added as a part of security scheme: bearer",
+                                "key": "Authorization",
+                                "value": "Bearer <token>"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/loans/customer/:customerId",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "loans",
+                                "customer",
+                                ":customerId"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "customerId",
+                                  "value": "1805"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "text",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "*/*"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": [\n    {\n      \"id\": 9893,\n      \"customerId\": 3017,\n      \"productId\": 8533,\n      \"principalAmount\": 5123.868721387703,\n      \"outstandingAmount\": 8735.951684207297,\n      \"accruedLateFee\": 4055.7749531734576,\n      \"structureType\": \"LUMP_SUM\",\n      \"billingCycleType\": \"INDIVIDUAL\",\n      \"dueDate\": \"2006-08-02\",\n      \"state\": \"OVERDUE\"\n    },\n    {\n      \"id\": 5367,\n      \"customerId\": 7605,\n      \"productId\": 8000,\n      \"principalAmount\": 5645.706817298684,\n      \"outstandingAmount\": 8899.182182363626,\n      \"accruedLateFee\": 8847.151459691722,\n      \"structureType\": \"LUMP_SUM\",\n      \"billingCycleType\": \"INDIVIDUAL\",\n      \"dueDate\": \"2023-09-07\",\n      \"state\": \"OPEN\"\n    }\n  ]\n}"
+                        },
+                        {
+                          "name": "list Customer Loans OK",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/loans/customer/:customerId",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "loans",
+                                "customer",
+                                ":customerId"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "customerId",
+                                  "value": "1"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": null,
+                          "header": [
+                            {
+                              "key": "X-Content-Type-Options",
+                              "value": "nosniff"
+                            },
+                            {
+                              "key": "X-XSS-Protection",
+                              "value": "0"
+                            },
+                            {
+                              "key": "Cache-Control",
+                              "value": "no-cache, no-store, max-age=0, must-revalidate"
+                            },
+                            {
+                              "key": "Pragma",
+                              "value": "no-cache"
+                            },
+                            {
+                              "key": "Expires",
+                              "value": "0"
+                            },
+                            {
+                              "key": "X-Frame-Options",
+                              "value": "SAMEORIGIN"
+                            },
+                            {
+                              "key": "Content-Type",
+                              "value": "application/json"
+                            },
+                            {
+                              "key": "Content-Length",
+                              "value": "265"
+                            },
+                            {
+                              "key": "Date",
+                              "value": "Thu, 02 Jul 2026 07:35:41 GMT"
+                            },
+                            {
+                              "key": "Keep-Alive",
+                              "value": "timeout=60"
+                            },
+                            {
+                              "key": "Connection",
+                              "value": "keep-alive"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "{\n    \"data\": [\n        {\n            \"accruedLateFee\": 0,\n            \"billingCycleType\": \"INDIVIDUAL\",\n            \"customerId\": 1,\n            \"dueDate\": \"2026-07-22\",\n            \"id\": 1,\n            \"outstandingAmount\": 1020,\n            \"principalAmount\": 1000,\n            \"productId\": 1,\n            \"state\": \"OPEN\",\n            \"structureType\": \"LUMP_SUM\"\n        }\n    ],\n    \"message\": \"Customer loans found\",\n    \"status\": true\n}"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "name": "list Loans",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{bearerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "GET",
+                "header": [
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "url": {
+                  "raw": "{{baseUrl}}/api/loans",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "loans"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "description": "Added as a part of security scheme: bearer",
+                        "key": "Authorization",
+                        "value": "Bearer <token>"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/loans",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "loans"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": [\n    {\n      \"id\": 9893,\n      \"customerId\": 3017,\n      \"productId\": 8533,\n      \"principalAmount\": 5123.868721387703,\n      \"outstandingAmount\": 8735.951684207297,\n      \"accruedLateFee\": 4055.7749531734576,\n      \"structureType\": \"LUMP_SUM\",\n      \"billingCycleType\": \"INDIVIDUAL\",\n      \"dueDate\": \"2006-08-02\",\n      \"state\": \"OVERDUE\"\n    },\n    {\n      \"id\": 5367,\n      \"customerId\": 7605,\n      \"productId\": 8000,\n      \"principalAmount\": 5645.706817298684,\n      \"outstandingAmount\": 8899.182182363626,\n      \"accruedLateFee\": 8847.151459691722,\n      \"structureType\": \"LUMP_SUM\",\n      \"billingCycleType\": \"INDIVIDUAL\",\n      \"dueDate\": \"2023-09-07\",\n      \"state\": \"OPEN\"\n    }\n  ]\n}"
+                },
+                {
+                  "name": "list Loans OK",
+                  "originalRequest": {
+                    "method": "GET",
+                    "header": [
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "url": {
+                      "raw": "{{baseUrl}}/api/loans",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "loans"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "SAMEORIGIN"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "473"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Thu, 02 Jul 2026 07:35:53 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"data\": [\n        {\n            \"accruedLateFee\": 0,\n            \"billingCycleType\": \"INDIVIDUAL\",\n            \"customerId\": 1,\n            \"dueDate\": \"2026-07-22\",\n            \"id\": 1,\n            \"outstandingAmount\": 1020,\n            \"principalAmount\": 1000,\n            \"productId\": 1,\n            \"state\": \"OPEN\",\n            \"structureType\": \"LUMP_SUM\"\n        },\n        {\n            \"accruedLateFee\": 22,\n            \"billingCycleType\": \"CONSOLIDATED\",\n            \"customerId\": 2,\n            \"dueDate\": \"2026-06-27\",\n            \"id\": 2,\n            \"outstandingAmount\": 2122,\n            \"principalAmount\": 2000,\n            \"productId\": 2,\n            \"state\": \"OVERDUE\",\n            \"structureType\": \"INSTALLMENT\"\n        }\n    ],\n    \"message\": \"Loans found\",\n    \"status\": true\n}"
+                }
+              ]
+            },
+            {
+              "name": "create Loan",
+              "request": {
+                "auth": {
+                  "type": "bearer",
+                  "bearer": [
+                    {
+                      "key": "token",
+                      "value": "{{bearerToken}}",
+                      "type": "string"
+                    }
+                  ]
+                },
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  },
+                  {
+                    "key": "Accept",
+                    "value": "*/*"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"billingCycleType\": \"CONSOLIDATED\",\n  \"customerId\": 1,\n  \"principalAmount\": 100,\n  \"productId\": 1,\n  \"structureType\": \"LUMP_SUM\",\n  \"consolidatedDueDay\": 2888\n}",
+                  "options": {
+                    "raw": {
+                      "headerFamily": "json",
+                      "language": "json"
+                    }
+                  }
+                },
+                "url": {
+                  "raw": "{{baseUrl}}/api/loans",
+                  "host": [
+                    "{{baseUrl}}"
+                  ],
+                  "path": [
+                    "api",
+                    "loans"
+                  ]
+                }
+              },
+              "response": [
+                {
+                  "name": "OK",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      },
+                      {
+                        "description": "Added as a part of security scheme: bearer",
+                        "key": "Authorization",
+                        "value": "Bearer <token>"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"billingCycleType\": \"CONSOLIDATED\",\n  \"customerId\": 6513,\n  \"principalAmount\": 8481.825631934607,\n  \"productId\": 8531,\n  \"structureType\": \"LUMP_SUM\",\n  \"consolidatedDueDay\": 2888\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/loans",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "loans"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": "text",
+                  "header": [
+                    {
+                      "key": "Content-Type",
+                      "value": "*/*"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": {\n    \"id\": 2580,\n    \"customerId\": 3342,\n    \"productId\": 7373,\n    \"principalAmount\": 3586.751021808889,\n    \"outstandingAmount\": 2038.779250401923,\n    \"accruedLateFee\": 3569.993249937491,\n    \"structureType\": \"LUMP_SUM\",\n    \"billingCycleType\": \"INDIVIDUAL\",\n    \"dueDate\": \"1983-05-06\",\n    \"state\": \"CLOSED\"\n  }\n}"
+                },
+                {
+                  "name": "create Loan OK",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"billingCycleType\": \"CONSOLIDATED\",\n  \"customerId\": 1,\n  \"principalAmount\": 1500,\n  \"productId\": 1,\n  \"structureType\": \"LUMP_SUM\",\n  \"consolidatedDueDay\": 2888\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/loans",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "loans"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "SAMEORIGIN"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "259"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Thu, 02 Jul 2026 07:56:15 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"data\": {\n        \"accruedLateFee\": 0,\n        \"billingCycleType\": \"CONSOLIDATED\",\n        \"customerId\": 1,\n        \"dueDate\": \"2026-08-31\",\n        \"id\": 100,\n        \"outstandingAmount\": 1530,\n        \"principalAmount\": 1500,\n        \"productId\": 1,\n        \"state\": \"OPEN\",\n        \"structureType\": \"LUMP_SUM\"\n    },\n    \"message\": \"Loan created\",\n    \"status\": true\n}"
+                },
+                {
+                  "name": "create Loan FAIL",
+                  "originalRequest": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"billingCycleType\": \"CONSOLIDATED\",\n  \"customerId\": 1,\n  \"principalAmount\": 8000,\n  \"productId\": 1,\n  \"structureType\": \"LUMP_SUM\",\n  \"consolidatedDueDay\": 2888\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/loans",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "loans"
+                      ]
+                    }
+                  },
+                  "status": "OK",
+                  "code": 200,
+                  "_postman_previewlanguage": null,
+                  "header": [
+                    {
+                      "key": "X-Content-Type-Options",
+                      "value": "nosniff"
+                    },
+                    {
+                      "key": "X-XSS-Protection",
+                      "value": "0"
+                    },
+                    {
+                      "key": "Cache-Control",
+                      "value": "no-cache, no-store, max-age=0, must-revalidate"
+                    },
+                    {
+                      "key": "Pragma",
+                      "value": "no-cache"
+                    },
+                    {
+                      "key": "Expires",
+                      "value": "0"
+                    },
+                    {
+                      "key": "X-Frame-Options",
+                      "value": "SAMEORIGIN"
+                    },
+                    {
+                      "key": "Content-Type",
+                      "value": "application/json"
+                    },
+                    {
+                      "key": "Content-Length",
+                      "value": "85"
+                    },
+                    {
+                      "key": "Date",
+                      "value": "Thu, 02 Jul 2026 07:56:39 GMT"
+                    },
+                    {
+                      "key": "Keep-Alive",
+                      "value": "timeout=60"
+                    },
+                    {
+                      "key": "Connection",
+                      "value": "keep-alive"
+                    }
+                  ],
+                  "cookie": [],
+                  "body": "{\n    \"data\": null,\n    \"message\": \"Requested amount exceeds customer loan limit\",\n    \"status\": false\n}"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "auth",
+          "item": [
+            {
+              "name": "login",
+              "item": [
+                {
+                  "name": "login",
+                  "event": [
+                    {
+                      "listen": "test",
+                      "script": {
+                        "exec": [
+                          "// Stores the accessToken in an environment variable",
+                          "  var jsonData = pm.response.json();",
+                          "pm.environment.set(\"bearerToken\", jsonData.data.token);"
+                        ],
+                        "type": "text/javascript",
+                        "packages": {},
+                        "requests": {}
+                      }
+                    }
+                  ],
+                  "request": {
+                    "method": "POST",
+                    "header": [
+                      {
+                        "key": "Content-Type",
+                        "value": "application/json"
+                      },
+                      {
+                        "key": "Accept",
+                        "value": "*/*"
+                      }
+                    ],
+                    "body": {
+                      "mode": "raw",
+                      "raw": "{\n  \"password\": \"password\",\n  \"userName\": \"john\"\n}",
+                      "options": {
+                        "raw": {
+                          "headerFamily": "json",
+                          "language": "json"
+                        }
+                      }
+                    },
+                    "url": {
+                      "raw": "{{baseUrl}}/api/auth/login",
+                      "host": [
+                        "{{baseUrl}}"
+                      ],
+                      "path": [
+                        "api",
+                        "auth",
+                        "login"
+                      ]
+                    }
+                  },
+                  "response": [
+                    {
+                      "name": "OK",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"password\": \"string\",\n  \"userName\": \"string\"\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/auth/login",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "auth",
+                            "login"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": "text",
+                      "header": [
+                        {
+                          "key": "Content-Type",
+                          "value": "*/*"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": {\n    \"token\": \"string\",\n    \"tokenType\": \"string\",\n    \"expiresInSeconds\": 8393\n  }\n}"
+                    },
+                    {
+                      "name": "login OK",
+                      "originalRequest": {
+                        "method": "POST",
+                        "header": [
+                          {
+                            "key": "Content-Type",
+                            "value": "application/json"
+                          },
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "body": {
+                          "mode": "raw",
+                          "raw": "{\n  \"password\": \"password\",\n  \"userName\": \"john\"\n}",
+                          "options": {
+                            "raw": {
+                              "headerFamily": "json",
+                              "language": "json"
+                            }
+                          }
+                        },
+                        "url": {
+                          "raw": "{{baseUrl}}/api/auth/login",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "auth",
+                            "login"
+                          ]
+                        }
+                      },
+                      "status": "OK",
+                      "code": 200,
+                      "_postman_previewlanguage": null,
+                      "header": [
+                        {
+                          "key": "X-Content-Type-Options",
+                          "value": "nosniff"
+                        },
+                        {
+                          "key": "X-XSS-Protection",
+                          "value": "0"
+                        },
+                        {
+                          "key": "Cache-Control",
+                          "value": "no-cache, no-store, max-age=0, must-revalidate"
+                        },
+                        {
+                          "key": "Pragma",
+                          "value": "no-cache"
+                        },
+                        {
+                          "key": "Expires",
+                          "value": "0"
+                        },
+                        {
+                          "key": "X-Frame-Options",
+                          "value": "SAMEORIGIN"
+                        },
+                        {
+                          "key": "Content-Type",
+                          "value": "application/json"
+                        },
+                        {
+                          "key": "Content-Length",
+                          "value": "286"
+                        },
+                        {
+                          "key": "Date",
+                          "value": "Thu, 02 Jul 2026 07:31:28 GMT"
+                        },
+                        {
+                          "key": "Keep-Alive",
+                          "value": "timeout=60"
+                        },
+                        {
+                          "key": "Connection",
+                          "value": "keep-alive"
+                        }
+                      ],
+                      "cookie": [],
+                      "body": "{\n    \"data\": {\n        \"expiresInSeconds\": 7200,\n        \"token\": \"eyJhbGciOiJIUzM4NCJ9.eyJyb2xlcyI6WyJST0xFX1VTRVIiXSwic3ViIjoiam9obiIsImlhdCI6MTc4Mjk3NzQ4OCwiZXhwIjoxNzgyOTg0Njg4fQ.SAvf9l6duhhO9qHYEo4cPPvGW5PlrTpYxuQzWVnns1qRyHXOL7wC83AHHse6M_bY\",\n        \"tokenType\": \"Bearer\"\n    },\n    \"message\": \"Authenticated\",\n    \"status\": true\n}"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "notifications",
+          "item": [
+            {
+              "name": "customer",
+              "item": [
+                {
+                  "name": "{customerId}",
+                  "item": [
+                    {
+                      "name": "get Customer Notifications",
+                      "request": {
+                        "auth": {
+                          "type": "bearer",
+                          "bearer": [
+                            {
+                              "key": "token",
+                              "value": "{{bearerToken}}",
+                              "type": "string"
+                            }
+                          ]
+                        },
+                        "method": "GET",
+                        "header": [
+                          {
+                            "key": "Accept",
+                            "value": "*/*"
+                          }
+                        ],
+                        "url": {
+                          "raw": "{{baseUrl}}/api/notifications/customer/:customerId",
+                          "host": [
+                            "{{baseUrl}}"
+                          ],
+                          "path": [
+                            "api",
+                            "notifications",
+                            "customer",
+                            ":customerId"
+                          ],
+                          "variable": [
+                            {
+                              "key": "customerId",
+                              "value": "1"
+                            }
+                          ]
+                        }
+                      },
+                      "response": [
+                        {
+                          "name": "OK",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              },
+                              {
+                                "description": "Added as a part of security scheme: bearer",
+                                "key": "Authorization",
+                                "value": "Bearer <token>"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/notifications/customer/:customerId",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "notifications",
+                                "customer",
+                                ":customerId"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "customerId",
+                                  "value": "1805"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": "text",
+                          "header": [
+                            {
+                              "key": "Content-Type",
+                              "value": "*/*"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "{\n  \"status\": true,\n  \"message\": \"string\",\n  \"data\": [\n    {\n      \"id\": 3120,\n      \"customerId\": 3508,\n      \"loanId\": 1174,\n      \"eventType\": \"string\",\n      \"channel\": \"SMS\",\n      \"message\": \"string\",\n      \"sentAt\": \"2008-10-12T03:50:47.779Z\"\n    },\n    {\n      \"id\": 1512,\n      \"customerId\": 9605,\n      \"loanId\": 7906,\n      \"eventType\": \"string\",\n      \"channel\": \"PUSH\",\n      \"message\": \"string\",\n      \"sentAt\": \"1961-02-17T13:59:32.913Z\"\n    }\n  ]\n}"
+                        },
+                        {
+                          "name": "get Customer Notifications OK",
+                          "originalRequest": {
+                            "method": "GET",
+                            "header": [
+                              {
+                                "key": "Accept",
+                                "value": "*/*"
+                              }
+                            ],
+                            "url": {
+                              "raw": "{{baseUrl}}/api/notifications/customer/:customerId",
+                              "host": [
+                                "{{baseUrl}}"
+                              ],
+                              "path": [
+                                "api",
+                                "notifications",
+                                "customer",
+                                ":customerId"
+                              ],
+                              "variable": [
+                                {
+                                  "key": "customerId",
+                                  "value": "1"
+                                }
+                              ]
+                            }
+                          },
+                          "status": "OK",
+                          "code": 200,
+                          "_postman_previewlanguage": null,
+                          "header": [
+                            {
+                              "key": "X-Content-Type-Options",
+                              "value": "nosniff"
+                            },
+                            {
+                              "key": "X-XSS-Protection",
+                              "value": "0"
+                            },
+                            {
+                              "key": "Cache-Control",
+                              "value": "no-cache, no-store, max-age=0, must-revalidate"
+                            },
+                            {
+                              "key": "Pragma",
+                              "value": "no-cache"
+                            },
+                            {
+                              "key": "Expires",
+                              "value": "0"
+                            },
+                            {
+                              "key": "X-Frame-Options",
+                              "value": "SAMEORIGIN"
+                            },
+                            {
+                              "key": "Content-Type",
+                              "value": "application/json"
+                            },
+                            {
+                              "key": "Content-Length",
+                              "value": "751"
+                            },
+                            {
+                              "key": "Date",
+                              "value": "Thu, 02 Jul 2026 08:02:55 GMT"
+                            },
+                            {
+                              "key": "Keep-Alive",
+                              "value": "timeout=60"
+                            },
+                            {
+                              "key": "Connection",
+                              "value": "keep-alive"
+                            }
+                          ],
+                          "cookie": [],
+                          "body": "{\n    \"data\": [\n        {\n            \"channel\": \"EMAIL\",\n            \"customerId\": 1,\n            \"eventType\": \"LOAN_CREATED\",\n            \"id\": 1,\n            \"loanId\": 1,\n            \"message\": \"Your loan has been created.\",\n            \"sentAt\": \"2026-07-02T10:09:38.148188\"\n        },\n        {\n            \"channel\": \"EMAIL\",\n            \"customerId\": 1,\n            \"eventType\": \"LOAN_CREATED\",\n            \"id\": 101,\n            \"loanId\": 100,\n            \"message\": \"Your loan has been disbursed and is now active.\",\n            \"sentAt\": \"2026-07-02T10:56:15.771214\"\n        },\n        {\n            \"channel\": \"EMAIL\",\n            \"customerId\": 1,\n            \"eventType\": \"LOAN_CREATED\",\n            \"id\": 102,\n            \"loanId\": 101,\n            \"message\": \"Your loan has been disbursed and is now active.\",\n            \"sentAt\": \"2026-07-02T11:00:13.821655\"\n        },\n        {\n            \"channel\": \"EMAIL\",\n            \"customerId\": 1,\n            \"eventType\": \"REPAYMENT_RECEIVED\",\n            \"id\": 103,\n            \"loanId\": 101,\n            \"message\": \"Repayment received for loan #101\",\n            \"sentAt\": \"2026-07-02T11:02:44.693871\"\n        }\n    ],\n    \"message\": \"Notifications found\",\n    \"status\": true\n}"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080"
+    }
+  ]
+}
